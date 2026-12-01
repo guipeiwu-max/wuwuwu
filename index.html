@@ -1,0 +1,161 @@
+<!DOCTYPE html> <html lang="ko">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#285b91" name="theme-color"/><title>Yun Seoha | 윤서하 포트폴리오</title>
+<style>
+:root{--blue:#526b5d;--dark:#2f4037;--pale:#e8eee7;--ink:#303a34;--muted:#737d75;--line:#e3e7e1;--bg:#f7f7f2;--pink:#bd806b;--orange:#c6a66b;--teal:#7f9785;--yellow:#d5bd83}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,Pretendard,"Malgun Gothic","Microsoft YaHei",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}
+header{position:sticky;top:0;z-index:5;background:#fffffff0;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.nav{max-width:1120px;margin:auto;padding:12px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-weight:900;color:var(--blue);font-size:1.1rem}.links{display:flex;gap:19px;flex-wrap:wrap}.links a{font-size:.88rem;color:#68766d;font-weight:700}.links a:hover{color:var(--blue)}
+.hero,.section{max-width:1120px;margin:auto;padding:58px 22px}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:38px;padding-top:70px;position:relative}.eyebrow,.kicker{font-size:.76rem;font-weight:850;letter-spacing:.1em;color:#8b7466}.eyebrow{display:inline-block;background:#eee9dd;color:#80634f;padding:7px 12px;border-radius:30px}h1{font-size:clamp(2.4rem,5.7vw,4.4rem);line-height:1.12;letter-spacing:-.06em;color:var(--dark);margin:18px 0}h1 em{font-style:normal;background:linear-gradient(90deg,#718b79,#b68b70);-webkit-background-clip:text;background-clip:text;color:transparent}.bi{display:block;font-size:.8em;color:#879188;font-weight:600;letter-spacing:0;margin-top:3px}.lead,.intro{color:var(--muted)}.chips,.actions,.tags{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.chip,.tag{background:#e8eee7;color:#526b5d;border-radius:30px;padding:5px 10px;font-size:.8rem}.chip:nth-child(2),.tag:nth-child(2){background:#edf0e9;color:#657d6b}.chip:nth-child(3),.tag:nth-child(3){background:#f2ece3;color:#967557}.btn{border:0;border-radius:30px;padding:11px 17px;font-weight:800;cursor:pointer;display:inline-block}.primary{background:linear-gradient(110deg,#526b5d,#718878);color:white}.secondary{background:white;border:1px solid #d8dfd7;color:var(--blue)}.scene-motion{max-width:520px;width:100%;margin:auto;position:relative;transform:translate3d(0,0,0);transform-origin:center;will-change:transform;touch-action:pan-y}.scene-frame{padding:10px;border:1px solid #e3e8df;border-radius:26px;background:linear-gradient(145deg,#f7f5ee,#e8eee7 55%,#e2eae1);box-shadow:0 18px 48px #526b5d26;overflow:hidden}.scene-motion svg{width:100%;display:block}.caption{text-align:center;color:var(--muted);font-size:.82rem}.motion{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--muted);font-size:.8rem}.motion button{background:#fff;border:1px solid #d8dfd7;color:var(--blue);border-radius:30px;padding:7px 12px;cursor:pointer;font-weight:800}
+.section{padding-top:42px;padding-bottom:42px}.section h2{color:var(--dark);font-size:2rem;line-height:1.25;margin:6px 0}.about,.cards,.skills,.activities{display:grid;gap:15px}.about{grid-template-columns:1.2fr .8fr}.cards{grid-template-columns:repeat(3,1fr)}.skills{grid-template-columns:repeat(4,1fr)}.panel,.card,.skill,.activity{background:white;border:1px solid var(--line);border-radius:20px;padding:21px;box-shadow:0 8px 24px #526b5d12}.panel h3,.card h3,.skill h3,.activity h3{color:var(--dark);margin:0 0 8px}.panel p,.card p,.skill p,.activity p{color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.facts small{display:block;color:#879188}.facts strong{font-size:.9rem}.notice{background:#edf1eb;color:#68776b;padding:12px;border-radius:12px;font-size:.84rem;margin-top:14px}.card{display:flex;flex-direction:column;min-height:275px}.card p{font-size:.9rem}.card .detail{align-self:flex-start;margin-top:auto}.num{color:#a87968;font-weight:900;font-size:.8rem}.activity{display:grid;grid-template-columns:140px 1fr;gap:15px}.date{color:#718878;font-weight:800;font-size:.85rem}.contact{background:linear-gradient(120deg,#34483f,#526b5d 58%,#718878);color:white;border-radius:25px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}.contact h2{color:white}.contact p{color:#dbe4dc}.email{background:white;color:var(--blue);padding:12px 16px;border-radius:30px;font-weight:900;white-space:nowrap}footer{text-align:center;color:#879188;padding:25px;font-size:.8rem}
+dialog{width:min(560px,calc(100% - 28px));border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 24px 80px #34483f30}dialog::backdrop{background:#263b35aa}dialog p,dialog li{color:var(--muted)}.close-row{text-align:right}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:45px}.scene-column{order:1}.about{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.scene-motion{max-width:100%;transform:none!important}.nav{align-items:flex-start;flex-direction:column;padding:10px 16px}.links{width:100%;overflow-x:auto;flex-wrap:nowrap;gap:14px}.links a{white-space:nowrap;font-size:.8rem}.hero,.section{padding-left:17px;padding-right:17px}.cards,.skills{grid-template-columns:1fr}.activity{grid-template-columns:1fr;gap:2px}.contact{align-items:flex-start;flex-direction:column}.email{white-space:normal}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}} :root{--blue:#315f91;--dark:#183653;--pale:#e8f1fa;--ink:#26394d;--muted:#687b90;--line:#dce6f0;--bg:#f5f8fc;--pink:#7ea6cf;--orange:#9bbde0;--teal:#7199c4;--yellow:#c4d9ee}
+body{background:var(--bg);color:var(--ink);font-family:Inter,Pretendard,"Malgun Gothic",sans-serif}
+.brand,.links a:hover{color:#315f91}.links a{color:#637c96}
+.eyebrow{background:#e6f0fa;color:#315f91}.eyebrow,.kicker{color:#527ba5}
+h1,h2,.section h2{color:#183653}h1 em{background:linear-gradient(90deg,#315f91,#79a9d6);-webkit-background-clip:text;background-clip:text}
+.bi{color:#7890a8}.chip,.tag{background:#e8f1fa;color:#315f91}.chip:nth-child(2),.tag:nth-child(2){background:#edf4fb;color:#527ba5}.chip:nth-child(3),.tag:nth-child(3){background:#f0f5fa;color:#55718e}
+.primary{background:linear-gradient(110deg,#285783,#477eae)}.secondary{border-color:#d4e2f0;color:#315f91}
+.scene-frame{border-color:#d9e6f3;background:linear-gradient(145deg,#f7fbff,#e8f1fa 58%,#dceafa);box-shadow:0 18px 48px #315f911c}
+.motion button{border-color:#d4e2f0;color:#315f91}.panel,.card,.skill,.activity{border-color:#dce6f0;box-shadow:0 8px 24px #315f910d}
+.notice{background:#edf4fb;color:#58718a}.num{color:#527fa9}.date{color:#527fa5}
+.contact{background:linear-gradient(120deg,#183653,#285783 58%,#477eae)}.email{color:#315f91}
+dialog{box-shadow:0 24px 80px #18365330}dialog::backdrop{background:#183653aa}
+@media(max-width:560px){.scene-motion{max-width:100%;transform:none!important}}
+
+:root{--blue:#315f91;--dark:#183653;--pale:#e8f1fa;--ink:#26394d;--muted:#687b90;--line:#dce6f0;--bg:#f5f8fc;--pink:#7ea6cf;--orange:#9bbde0;--teal:#7199c4;--yellow:#c4d9ee}
+body{background:var(--bg);color:var(--ink);font-family:Inter,Pretendard,"Malgun Gothic",sans-serif}
+.brand,.links a:hover{color:#315f91}.links a{color:#637c96}
+.eyebrow{background:#e6f0fa;color:#315f91}.eyebrow,.kicker{color:#527ba5}
+h1,h2,.section h2{color:#183653}h1 em{background:linear-gradient(90deg,#315f91,#79a9d6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bi{color:#7890a8}.chip,.tag{background:#e8f1fa;color:#315f91}.chip:nth-child(2),.tag:nth-child(2){background:#edf4fb;color:#527ba5}.chip:nth-child(3),.tag:nth-child(3){background:#f0f5fa;color:#55718e}
+.primary{background:linear-gradient(110deg,#285783,#477eae)}.secondary{border-color:#d4e2f0;color:#315f91}
+.scene-frame{border-color:#d9e6f3;background:linear-gradient(145deg,#f7fbff,#e8f1fa 58%,#dceafa);box-shadow:0 18px 48px #315f911c}
+.motion button{border-color:#d4e2f0;color:#315f91}.panel,.card,.skill,.activity{border-color:#dce6f0;box-shadow:0 8px 24px #315f910d}
+.notice{background:#edf4fb;color:#58718a}.num{color:#527fa9}.date{color:#527fa5}
+.contact{background:linear-gradient(120deg,#183653,#285783 58%,#477eae)}.contact .kicker{color:#cbdff2}.contact p,.contact h2{color:#fff}.email{color:#315f91}
+dialog{box-shadow:0 24px 80px #18365330}dialog::backdrop{background:#183653aa}
+@media(max-width:560px){.scene-motion{max-width:100%;transform:none!important}}
+
+/* Bright, polished blue palette */
+:root{--blue:#1678c8;--dark:#123b63;--pale:#e5f3ff;--ink:#203d59;--muted:#637f99;--line:#d4e7f7;--bg:#f4faff;--pink:#78c8ee;--orange:#ffbd67;--teal:#35a8d8;--yellow:#ffdc8a}
+body{background:var(--bg);color:var(--ink)}
+header{background:#ffffffed;border-bottom-color:#d7e9f8}
+.brand,.links a:hover{color:#1678c8}.links a{color:#5f7f9d}
+.eyebrow{background:#dff1ff;color:#126eb8}.eyebrow,.kicker{color:#267fbd}
+h1,h2,.section h2{color:#123b63}h1 em{background:linear-gradient(90deg,#0879c9,#28b6dc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bi{color:#6d91b0}.chip,.tag{background:#e1f2ff;color:#126eb8}.chip:nth-child(2),.tag:nth-child(2){background:#e7f7ff;color:#1687b8}.chip:nth-child(3),.tag:nth-child(3){background:#fff1dc;color:#a66b21}
+.primary{background:linear-gradient(110deg,#126fbd,#1599d2);box-shadow:0 7px 18px #1685c52b}.secondary{border-color:#c9e1f4;color:#1678c8}
+.scene-frame{border-color:#cce4f7;background:linear-gradient(145deg,#fafdff,#e5f3ff 58%,#d3ebff);box-shadow:0 20px 52px #1678c826}
+.motion button{border-color:#c9e1f4;color:#1678c8}.panel,.card,.skill,.activity{border-color:#d7e8f6;box-shadow:0 8px 25px #176da610}
+.notice{background:#e8f5ff;color:#527694}.num{color:#167fc2}.date{color:#267fbd}
+.contact{background:linear-gradient(120deg,#123b63,#126fbd 58%,#1599d2)}.contact .kicker{color:#cceaff}.contact p,.contact h2{color:#fff}.email{color:#126fbd}
+dialog{box-shadow:0 24px 80px #123b6330}dialog::backdrop{background:#123b63aa}
+@media(max-width:560px){.scene-motion{max-width:100%;transform:none!important}}
+</style>
+</head>
+<body>
+<header><div class="nav"><a class="brand" href="#home">SEOHA.</a><nav class="links" aria-label="메뉴"><a href="#about">소개</a><a href="#projects">프로젝트</a><a href="#skills">역량</a><a href="#activities">활동</a><a href="#contact">연락처</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div>
+<span class="eyebrow">SOLDAM UNIVERSITY · PORTFOLIO</span>
+<h1>데이터로 가치를 발견하고,<br><em>더 나은 미래를 연결합니다.</em><span class="bi">데이터로 가치를 발견하고 더 나은 미래를 연결합니다.</span></h1>
+<p class="lead">안녕하세요. Yun Seoha입니다. Soldam대학교 경영정보학과에서 데이터 분석과 디지털 비즈니스를 공부하고 있습니다. 복잡한 정보를 명확한 인사이트로 바꾸고, 데이터 기반의 실질적인 해결책을 제안하는 일에 관심이 있습니다.</p>
+<div class="chips"><span class="chip">데이터 분석</span><span class="chip">경영정보</span><span class="chip">서비스 기획</span></div>
+<div class="actions"><a class="btn primary" href="#projects">프로젝트 보기 ↗</a><a class="btn secondary" href="#contact">연락하기</a></div>
+</div>
+<div class="scene-column"><div class="scene-motion" id="studioScene" aria-label="청정에너지 데이터 스튜디오">
+<div class="scene-frame"><svg viewBox="0 0 560 430" role="img" aria-labelledby="stitle sdesc" xmlns="http://www.w3.org/2000/svg">
+<title id="stitle">푸른 미래 에너지 랩</title>
+<desc id="sdesc">태양광 패널과 풍력 발전기, 친환경 도시, 데이터 분석 화면, 노트북과 작은 식물이 어우러진 풍성한 청정에너지 일러스트</desc>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eaf6ff"/><stop offset=".55" stop-color="#cce8ff"/><stop offset="1" stop-color="#b5dcfb"/></linearGradient>
+ <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#72b9e9"/><stop offset="1" stop-color="#3c8fce"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#245f9b"/><stop offset="1" stop-color="#123e70"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123c69"/><stop offset="1" stop-color="#0c2d50"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f0f8ff"/></linearGradient>
+ <filter id="softshadow" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#164b7c" flood-opacity=".2"/></filter>
+ <pattern id="solarGrid" width="23" height="17" patternUnits="userSpaceOnUse"><path d="M0 0H23M0 0V17" stroke="#8cc9f3" stroke-width="1.5" opacity=".8"/></pattern>
+</defs>
+<rect x="9" y="9" width="542" height="412" rx="28" fill="url(#sky)"/>
+<!-- sun, clouds and distant birds -->
+<circle cx="454" cy="76" r="37" fill="#fff" opacity=".95"/><circle cx="454" cy="76" r="25" fill="#ffe29a"/>
+<g fill="#fff" opacity=".9"><path d="M64 93c0-10 8-18 18-18 6-15 27-16 35-2 12-3 23 6 23 18 0 8-7 15-16 15H81c-10 0-17-5-17-13Z"/><path d="M278 67c0-7 6-13 13-13 5-11 20-12 26-1 9-2 17 4 17 13 0 6-5 11-12 11h-31c-8 0-13-4-13-10Z"/></g>
+<g fill="none" stroke="#6da9d8" stroke-width="2.2" stroke-linecap="round"><path d="M205 103q8-8 16 0m5 0q8-8 16 0"/><path d="M365 127q6-6 12 0m4 0q6-6 12 0"/></g>
+<!-- rolling landscape and city -->
+<path d="M10 250Q90 205 170 242T330 233T550 224V420H10Z" fill="#d5ecfc"/>
+<path d="M10 282Q95 235 190 270T370 260T550 252V420H10Z" fill="url(#hill)"/>
+<path d="M10 326Q110 289 210 318T410 303T550 300V420H10Z" fill="#70b6e6" opacity=".78"/>
+<g fill="#eaf6ff" opacity=".92"><rect x="350" y="194" width="22" height="58" rx="3"/><rect x="379" y="178" width="28" height="74" rx="3"/><rect x="414" y="200" width="20" height="52" rx="3"/><rect x="440" y="185" width="25" height="67" rx="3"/><rect x="472" y="207" width="18" height="45" rx="3"/></g>
+<g fill="#72aede"><rect x="356" y="203" width="5" height="7" rx="1"/><rect x="366" y="203" width="4" height="7" rx="1"/><rect x="386" y="188" width="6" height="8" rx="1"/><rect x="397" y="188" width="6" height="8" rx="1"/><rect x="446" y="195" width="6" height="8" rx="1"/><rect x="457" y="195" width="6" height="8" rx="1"/></g>
+<!-- wind turbines -->
+<g stroke="#f7fcff" stroke-width="5" stroke-linecap="round" fill="none"><path d="M112 283V147m0 0-33-42m33 42 43-25m-43 25 4 47"/><path d="M205 273V181m0 0-24-31m24 31 32-19m-32 19 3 35"/><path d="M302 264V155m0 0-27-35m27 35 36-21m-36 21 3 39"/></g>
+<g fill="#fff"><circle cx="112" cy="147" r="6"/><circle cx="205" cy="181" r="5"/><circle cx="302" cy="155" r="5"/></g>
+<!-- solar farm -->
+<g filter="url(#softshadow)"><path d="M25 324l112-21 22 53-119 22Z" fill="url(#panel)"/><path d="M25 324l112-21 22 53-119 22Z" fill="url(#solarGrid)"/><path d="M49 376l-5 16m83-32 8 13" stroke="#f4fbff" stroke-width="4" stroke-linecap="round"/></g>
+<!-- floating analytics panel -->
+<g filter="url(#softshadow)"><rect x="326" y="105" width="197" height="133" rx="17" fill="url(#card)"/><circle cx="345" cy="124" r="5" fill="#39a4e8"/><circle cx="360" cy="124" r="5" fill="#7bc8f2"/><circle cx="375" cy="124" r="5" fill="#f6bd65"/><rect x="343" y="141" width="74" height="7" rx="3.5" fill="#c8e2f6"/><rect x="343" y="154" width="45" height="5" rx="2.5" fill="#e0edf8"/><rect x="343" y="169" width="163" height="53" rx="8" fill="#eaf4fc"/><path d="M354 210v-12l22-12 18 8 20-17 19 8 18-14 22 7 21-13" fill="none" stroke="#268bd0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M354 212h145" stroke="#c6dff2" stroke-width="1.5"/><circle cx="433" cy="177" r="4" fill="#ffbd67"/><circle cx="494" cy="175" r="4" fill="#1686ca"/></g>
+<!-- small KPI tile -->
+<g filter="url(#softshadow)"><rect x="25" y="145" width="93" height="65" rx="12" fill="#fff"/><text x="38" y="166" font-size="9" font-family="Arial,sans-serif" fill="#6d8ca8" font-weight="700">CLEAN ENERGY</text><text x="38" y="190" font-size="19" font-family="Arial,sans-serif" fill="#176eae" font-weight="800">+24%</text><path d="M83 188l8-8 7 4 10-13" stroke="#25a6d9" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<!-- laptop and desk -->
+<g filter="url(#softshadow)"><path d="M169 274h190l-13 111H183Z" fill="#f8fcff"/><path d="M181 284h166l-10 86H192Z" fill="url(#screen)"/><rect x="197" y="299" width="64" height="6" rx="3" fill="#77bce9"/><rect x="197" y="312" width="43" height="4" rx="2" fill="#477da9"/><rect x="197" y="329" width="55" height="31" rx="5" fill="#1d527f"/><path d="M203 352l11-11 10 5 12-13 12 8" fill="none" stroke="#61c8ed" stroke-width="2.5" stroke-linecap="round"/><rect x="261" y="329" width="72" height="7" rx="3.5" fill="#386b98"/><rect x="261" y="343" width="59" height="5" rx="2.5" fill="#386b98"/><rect x="261" y="354" width="66" height="5" rx="2.5" fill="#386b98"/><path d="M158 386h213l-18 16H175Z" fill="#83a9c9"/><path d="M228 386h65l-6 6h-53Z" fill="#dff0fc"/></g>
+<!-- plant, energy icon and small details -->
+<g transform="translate(490 310)" filter="url(#softshadow)"><circle r="28" fill="#fff"/><path d="M1 16V-5m0 5C-15 1-17-10-15-17-3-17 3-10 1 0m0-1C7-16 18-15 20-13 18-2 10 3 1 2" fill="#43a9d5" stroke="#2385bd" stroke-width="1.5"/></g>
+<g transform="translate(150 220)" filter="url(#softshadow)"><circle r="19" fill="#fff"/><path d="M2-12-8 2h8l-2 12 12-18H3Z" fill="#ffbd67"/></g>
+<g fill="#fff" opacity=".85"><circle cx="247" cy="91" r="3.5"/><circle cx="516" cy="274" r="4"/><circle cx="292" cy="302" r="3"/></g>
+</svg></div>
+<p class="caption">풍력 터빈과 푸른 풍경은 청정에너지를, 대시보드와 노트북은 데이터 분석과 문제 해결 역량을 상징합니다.</p>
+</div><div class="motion"><span id="motionStatus" aria-live="polite">움직임 켜짐</span><button id="motionToggle" type="button" aria-pressed="false">움직임 멈춤</button></div></div>
+</section>
+<section class="section" id="about"><div class="kicker">01 · ABOUT ME</div><h2>자기소개</h2><p class="intro">데이터로 문제를 이해하고 협업으로 변화를 만듭니다.</p>
+<div class="about"><article class="panel"><h3>안녕하세요, 윤서하입니다.</h3><p>Soldam대학교 경영정보학과에서 데이터 기반 의사결정, 데이터베이스, 디지털 비즈니스 모델을 공부하고 있습니다. 데이터 뒤에 있는 실제 요구를 살피고 분석 결과를 실행 가능한 제안으로 정리하는 것을 좋아합니다.</p><p>이러한 역량을 Moabit에너지의 업무에 적용해 에너지 데이터를 이해하고 새로운 개선 기회를 찾는 데 기여하고 싶습니다.</p><div class="notice">본 포트폴리오의 인물, 학력, 프로젝트, 인턴 및 활동 이력은 모두 가상 설정입니다.</div></article>
+<aside class="panel"><h3>기본 정보</h3><div class="facts"><div><small>이름</small><strong>Yun Seoha / 윤서하</strong></div><div><small>학교</small><strong>Soldam대학교</strong></div><div><small>전공</small><strong>경영정보학과</strong></div><div><small>지원 기업</small><strong>Moabit에너지</strong></div><div><small>인턴 회사</small><strong>Yeoul Data Lab</strong></div><div><small>관심 분야</small><strong>에너지 데이터</strong></div></div></aside></div></section>
+<section class="section" id="projects"><div class="kicker">02 · PROJECTS</div><h2>프로젝트</h2><p class="intro">데이터 정리와 분석부터 시각화 및 서비스 제안까지.</p><div class="cards">
+<article class="card"><span class="num">PROJECT 01</span><h3>캠퍼스 에너지 사용량 분석</h3><p>건물별 전력 사용 패턴을 비교해 피크 시간대와 절감 가능 구간을 찾았습니다.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">데이터 시각화</span></div><button class="btn secondary detail" data-project="energy">상세 보기 ↗</button></article>
+<article class="card"><span class="num">PROJECT 02</span><h3>소상공인 매출 인사이트 대시보드</h3><p>가상 매출 데이터로 기간, 상품, 요일별 성과를 확인하는 대시보드를 기획했습니다.</p><div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">요구사항 분석</span></div><button class="btn secondary detail" data-project="dashboard">상세 보기 ↗</button></article>
+<article class="card"><span class="num">PROJECT 03</span><h3>친환경 생활 실천 서비스 기획</h3><p>사용자가 친환경 행동을 기록하고 목표를 세우며 꾸준히 참여하도록 돕는 서비스를 설계했습니다.</p><div class="tags"><span class="tag">서비스 기획</span><span class="tag">Figma</span><span class="tag">사용자 조사</span></div><button class="btn secondary detail" data-project="service">상세 보기 ↗</button></article>
+</div></section>
+<section class="section" id="skills"><div class="kicker">03 · SKILLS</div><h2>역량</h2><div class="skills">
+<article class="skill"><h3>데이터 분석</h3><p>Python과 Pandas를 활용한 데이터 정제, 탐색 및 기초 통계 분석</p></article>
+<article class="skill"><h3>데이터베이스</h3><p>SQL 조회, 조인, 집계 및 데이터 구조 이해</p></article>
+<article class="skill"><h3>시각화와 문서화</h3><p>Power BI와 Excel을 활용한 인사이트 시각화 및 전달</p></article>
+<article class="skill"><h3>협업과 기획</h3><p>요구사항 정리, 일정 관리, 문제 정의 및 팀 커뮤니케이션</p></article>
+</div></section>
+<section class="section" id="activities"><div class="kicker">04 · ACTIVITIES</div><h2>활동 기록</h2><div class="activities">
+<article class="activity"><div class="date">2025.07 – 2025.08</div><div><h3>Yeoul Data Lab · 데이터 분석 인턴</h3><p>데이터 정합성 점검, 주간 보고서 초안 작성, 대시보드 지표 검토를 보조했습니다.</p></div></article>
+<article class="activity"><div class="date">2025.05</div><div><h3>Byeolsup 데이터 챌린지 · 참가</h3><p>공공 데이터로 지역 생활환경 지표를 분석하고 팀 발표 자료를 제작했습니다.</p></div></article>
+<article class="activity"><div class="date">2024.09 – 2025.06</div><div><h3>Soldam대학교 데이터 인사이트 학회</h3><p>SQL과 데이터 시각화를 공부하고 소규모 분석 프로젝트를 진행했습니다.</p></div></article>
+</div><div class="notice">위 인턴십, 대회 및 학회 활동은 모두 가상이며 실제 기관의 공식 경력이 아닙니다.</div></section>
+<section class="section" id="contact"><div class="contact"><div><div class="kicker" style="color:#cbdff2">05 · CONTACT</div><h2>함께 의미 있는 변화를 만들어 가길 기대합니다.</h2><p>데이터와 에너지의 가능성에 대해 이메일로 연락해 주세요.</p></div><a class="email" href="mailto:seoha@example.com">seoha@example.com</a></div></section>
+</main>
+<footer>© 2026 Yun Seoha · 가상 인물 포트폴리오 · 모든 이력은 허구입니다.</footer>
+<dialog id="projectDialog"><h2 id="dialogTitle">프로젝트 상세</h2><div id="dialogBody"></div><div class="close-row"><button class="btn primary" id="dialogClose">닫기</button></div></dialog>
+<script>
+const details={
+energy:{title:"캠퍼스 에너지 사용량 분석",body:"<p><b>목표</b><br>건물별 에너지 소비 특성을 비교해 절감 우선순위를 제안했습니다.</p><ul><li>가상 전력 데이터를 정리하고 결측치를 점검</li><li>시간대와 건물별 전력 사용 패턴 비교</li><li>피크 시간대 설비 점검과 사용량 모니터링 제안</li></ul><p><b>배운 점</b><br>분석 결과는 실행 가능한 제안으로 전달되어야 합니다.</p>"},
+dashboard:{title:"소상공인 매출 인사이트 대시보드",body:"<p><b>목표</b><br>매출 흐름을 빠르게 파악하는 대시보드를 설계했습니다.</p><ul><li>매출, 주문 수, 객단가 등 핵심 지표 정의</li><li>기간, 상품군, 요일별 SQL 데이터 집계</li><li>핵심 지표와 상세 분석 화면 구조 설계</li></ul><p><b>배운 점</b><br>대시보드는 정보를 나열하기보다 중요한 질문에 답해야 합니다.</p>"},
+service:{title:"친환경 생활 실천 서비스 기획",body:"<p><b>목표</b><br>친환경 행동을 기록하고 꾸준히 참여하도록 돕는 서비스를 기획했습니다.</p><ul><li>사용자의 참여 장벽과 동기 정리</li><li>행동 기록, 주간 리포트, 목표 설정 흐름 설계</li><li>개인 성취와 지역사회 참여를 연결하는 방향 제안</li></ul><p><b>배운 점</b><br>지속 가능한 서비스는 일상에 자연스럽게 자리 잡아야 합니다.</p>"}};
+const dialog=document.getElementById("projectDialog");
+document.querySelectorAll("[data-project]").forEach(b=>b.addEventListener("click",()=>{const d=details[b.dataset.project];document.getElementById("dialogTitle").textContent=d.title;document.getElementById("dialogBody").innerHTML=d.body;if(dialog.showModal)dialog.showModal();else dialog.setAttribute("open","")}));
+document.getElementById("dialogClose").addEventListener("click",()=>dialog.close());
+dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
+(()=>{
+const scene=document.getElementById("studioScene"),toggle=document.getElementById("motionToggle"),status=document.getElementById("motionStatus");
+const reduce=matchMedia("(prefers-reduced-motion: reduce)"),touch=matchMedia("(hover: none), (pointer: coarse)");
+let paused=false,visible=!document.hidden,raf=0,px=0,py=0,tx=0,ty=0,scrollTarget=0,scrollNow=0;
+const allowed=()=>!paused&&!reduce.matches&&visible;
+function update(){toggle.textContent=allowed()?"움직임 멈춤":"움직임 시작";toggle.setAttribute("aria-pressed",String(!allowed()));status.textContent=paused?"움직임 일시 정지":reduce.matches?"동작 줄이기 설정 적용":!visible?"탭 숨김으로 일시 정지":"움직임 켜짐"}
+function reset(){px=py=tx=ty=scrollTarget=scrollNow=0}
+function stop(){if(raf)cancelAnimationFrame(raf);raf=0;scene.style.transform="translate3d(0,0,0)"}
+function frame(t){if(!allowed()){raf=0;return}const floatY=Math.sin(t/7000*Math.PI*2)*8;px+=(tx-px)*.075;py+=(ty-py)*.075;scrollNow+=(scrollTarget-scrollNow)*.12;const x=px*6,y=floatY+scrollNow,rx=py*-8,ry=px*8;scene.style.transform=`perspective(900px) translate3d(${x.toFixed(2)}px,${y.toFixed(2)}px,0) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;raf=requestAnimationFrame(frame)}
+function sync(){if(allowed()&&!raf)raf=requestAnimationFrame(frame);else if(!allowed()){stop();reset()}update()}
+toggle.addEventListener("click",()=>{paused=!paused;sync()});
+if(!touch.matches){scene.addEventListener("pointermove",e=>{if(!allowed()||e.pointerType!=="mouse")return;const r=scene.getBoundingClientRect();tx=Math.max(-1,Math.min(1,((e.clientX-r.left)/r.width-.5)*2));ty=Math.max(-1,Math.min(1,((e.clientY-r.top)/r.height-.5)*2))});scene.addEventListener("pointerleave",()=>{tx=ty=0})}
+addEventListener("scroll",()=>{scrollTarget=-Math.min(20,Math.max(0,scrollY*.035))},{passive:true});
+document.addEventListener("visibilitychange",()=>{visible=!document.hidden;sync()});
+if(reduce.addEventListener)reduce.addEventListener("change",sync);if(touch.addEventListener)touch.addEventListener("change",reset);sync();
+})();
+</script>
+</body></html>
